@@ -10,7 +10,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/spf13/cobra v1.10.2
 	github.com/tidwall/gjson v1.21.2
-	github.com/tidwall/sjson v1.2.11
+	github.com/tidwall/sjson v1.2.12
 )
 
 require (
