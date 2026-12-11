@@ -1,5 +1,21 @@
 # Changelog
 
+## [v0.2.4](https://github.com/crstian19/nanoleaf-claude-usage/releases/tag/v0.2.4)
+
+[Compare to previous version](https://github.com/crstian19/nanoleaf-claude-usage/compare/v0.2.3...v0.2.4)
+
+### Bug Fixes
+
+- **deps**: update module github.com/tidwall/gjson to v1.20.6 (#32) ([9babdd4](https://github.com/crstian19/nanoleaf-claude-usage/commit/9babdd436dc09212af9324f5dfd4793df3d316e2))
+- **deps**: update module github.com/tidwall/gjson to v1.20.7 (#37) ([ce2895f](https://github.com/crstian19/nanoleaf-claude-usage/commit/ce2895fc3a7eb3ccc6354ccac47888c5aafa9da5))
+- **deps**: update module charm.land/bubbletea/v2 to v2.1.3 (#36) ([d40d8df](https://github.com/crstian19/nanoleaf-claude-usage/commit/d40d8df41ac95d4e601422952c874d5afdf0ee87))
+- **deps**: update module charm.land/bubbletea/v2 to v2.2.0 (#38) ([4fb7686](https://github.com/crstian19/nanoleaf-claude-usage/commit/4fb76866e4e1a0c140474dc7924c976f36889eaa))
+- **deps**: update module github.com/tidwall/gjson to v1.21.0 (#43) ([357996c](https://github.com/crstian19/nanoleaf-claude-usage/commit/357996c623b1a3b7d4f00fd37e05c079d974cf3a))
+- **deps**: update module github.com/tidwall/gjson to v1.21.2 (#44) ([ac90a6e](https://github.com/crstian19/nanoleaf-claude-usage/commit/ac90a6e2834702546ff6ad29c9540d764f549cbb))
+- **deps**: update module github.com/tidwall/sjson to v1.2.12 (#45) ([7f751e1](https://github.com/crstian19/nanoleaf-claude-usage/commit/7f751e1499c6867569c25cc0027210e67b2f588f))
+- **deps**: update module github.com/tidwall/gjson to v1.21.3 (#46) ([54d38a9](https://github.com/crstian19/nanoleaf-claude-usage/commit/54d38a918b81687748ff9a7350ec3922522713b5))
+- **deps**: update module charm.land/fang/v2 to v2.1.0 (#47) ([c90886e](https://github.com/crstian19/nanoleaf-claude-usage/commit/c90886e6a36a5847bfccb9fc3408145228a38308))
+
 ## [v0.2.3](https://github.com/crstian19/nanoleaf-claude-usage/releases/tag/v0.2.3)
 
 [Compare to previous version](https://github.com/crstian19/nanoleaf-claude-usage/compare/v0.2.2...v0.2.3)
