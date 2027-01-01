@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.2.5](https://github.com/crstian19/nanoleaf-claude-usage/releases/tag/v0.2.5)
+
+[Compare to previous version](https://github.com/crstian19/nanoleaf-claude-usage/compare/v0.2.4...v0.2.5)
+
+### Bug Fixes
+
+- **deps**: update module github.com/tidwall/gjson to v1.22.0 (#52) ([de64387](https://github.com/crstian19/nanoleaf-claude-usage/commit/de64387c095121689fb51276affa05e20664cf11))
+- **deps**: update module github.com/tidwall/gjson to v1.22.1 (#54) ([4252a03](https://github.com/crstian19/nanoleaf-claude-usage/commit/4252a0325571ae5f02c616cdd7f92695e3271bc9))
+- **deps**: update module github.com/tidwall/gjson to v1.22.2 (#55) ([16b0bb2](https://github.com/crstian19/nanoleaf-claude-usage/commit/16b0bb2a4e9a285844e781d9942cf0da04cdc805))
+- **deps**: update charm (#57) ([71bd2ad](https://github.com/crstian19/nanoleaf-claude-usage/commit/71bd2adf3c6d8837d6a78387dea4555a6838dcae))
+
 ## [v0.2.4](https://github.com/crstian19/nanoleaf-claude-usage/releases/tag/v0.2.4)
 
 [Compare to previous version](https://github.com/crstian19/nanoleaf-claude-usage/compare/v0.2.3...v0.2.4)
